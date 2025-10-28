@@ -25,6 +25,35 @@ body {
   margin:0px;
 }
 
+/* Accessibility: Skip Link */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  text-decoration: none;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Accessibility: Focus States */
+a:focus,
+button:focus {
+  outline: 3px solid #4A90E2;
+  outline-offset: 2px;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #4A90E2;
+  outline-offset: 2px;
+}
+
 .bio-header {
   display: grid;
   grid-template-areas:
@@ -53,7 +82,7 @@ body {
   grid-area: bio-summary;
   margin: 0px;
   padding: 2rem;
-  font-size: 2vh;
+  font-size: 1rem;
 }
 
 .bio-description::first-letter {
@@ -117,30 +146,30 @@ body {
 
 @media (max-width: 1300px) {
   .bio-description {
-    grid-area: bio-summary;
-    margin: 0px;
     padding: 1rem;
-    font-size: 0.7emh;
-  }
-}
-
-@media (max-width: 1000px) {
-  .bio-description {
-    grid-area: bio-summary;
-    margin: 0px;
-    padding: 1rem;
-    font-size: 0.43em;
+    font-size: 0.9rem;
   }
 }
 
 @media (max-width: 980px) {
-  .bio-header{
-    display:flex;
+  .bio-header {
+    display: flex;
     flex-direction: column;
     height: fit-content;
     align-items: center;
   }
-  .bio-image{
+
+  .bio-image {
     width: 300px;
+    height: auto;
+  }
+
+  .bio-description {
+    padding: 1rem;
+    font-size: 0.85rem;
+  }
+
+  .bio-title {
+    font-size: 1.75rem;
   }
 }
