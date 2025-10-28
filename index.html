@@ -3,17 +3,62 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Alan Turing</title>
+    <meta name="description" content="A tribute to Alan Turing, the father of computer science and artificial intelligence. Learn about his groundbreaking work in cryptography, the Turing machine, and his lasting legacy." />
+    <meta name="author" content="Matthew Taormina" />
+
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Alan Turing - A Tribute to the Father of Computer Science" />
+    <meta property="og:description" content="A tribute to Alan Turing, the father of computer science and artificial intelligence. Learn about his groundbreaking work in cryptography, the Turing machine, and his lasting legacy." />
+    <meta property="og:image" content="./img/Alan-Turing.webp" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Alan Turing - A Tribute to the Father of Computer Science" />
+    <meta name="twitter:description" content="A tribute to Alan Turing, the father of computer science and artificial intelligence." />
+    <meta name="twitter:image" content="./img/Alan-Turing.webp" />
+
+    <title>Alan Turing - Father of Computer Science | Tribute Page</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="stylesheet" href="style.css" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Alan Turing",
+      "birthDate": "1912-06-23",
+      "deathDate": "1954-06-07",
+      "description": "British mathematician, logician, and cryptanalyst, widely regarded as the father of theoretical computer science and artificial intelligence.",
+      "jobTitle": "Mathematician, Logician, Cryptanalyst",
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "King's College, University of Cambridge"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Princeton University"
+        }
+      ],
+      "knowsAbout": ["Computer Science", "Artificial Intelligence", "Cryptography", "Mathematics"],
+      "image": "./img/Alan-Turing.webp"
+    }
+    </script>
   </head>
   <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <header class="bio-header">
       <img
         src="./img/Alan-Turing.webp"
-        alt="Portrait headshot of ALan Turning in black and white"
+        alt="Portrait headshot of Alan Turing in black and white"
         class="bio-image"
+        loading="lazy"
+        width="250"
+        height="370"
       />
-      <h1 class="bio-title">Alan Turning</h1>
+      <h1 class="bio-title">Alan Turing</h1>
       <p class="bio-description">
         Alan Turing was a highly influential British mathematician, logician,
         and cryptanalyst, widely regarded as the father of theoretical computer
@@ -30,7 +75,7 @@
         homosexuality, which was a crime in Britain at the time.
       </p>
     </header>
-    <main>
+    <main id="main-content">
       <section class="bio-section">
         <h2 class="bio-section-heading">Early Life and Academic Foundations</h2>
         <p>
@@ -64,7 +109,7 @@
         </p>
         <p>
           This philosophical and mathematical inquiry led Turing to invent the
-          <strong> turning machine</strong>, a conceptual device that precisely
+          <strong>Turing machine</strong>, a conceptual device that precisely
           defined what a "computable" process is. This invention demonstrated
           his ability to translate abstract logical challenges into a concrete,
           theoretical mechanical process, effectively laying the groundwork for
@@ -235,11 +280,8 @@
       <div>
         <h2>Find me online</h2>
         <ul>
-          <li><a href="https://github.com/MatthewTaormina">GitHub</a></li>
-          <!-- <li>
-            <a href="https://www.linkedin.com/in/yourusername">LinkedIn</a>
-          </li> -->
-          <!-- <li><a href="#">Other Link</a></li> -->
+          <li><a href="https://github.com/MatthewTaormina" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/matthew-taormina" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
         </ul>
       </div>
     </footer>
